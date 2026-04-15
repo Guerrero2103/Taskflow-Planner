@@ -1,0 +1,67 @@
+@model List<TaskItem>
+@using Taskflow.Models
+@{
+    ViewData["Title"] = "Taken";
+    var sort = ViewBag.Sort as string ?? "due";
+    var curStatus = ViewBag.CurrentStatus as Taskflow.Models.TaskStatus?;
+}
+
+<div class="d-flex justify-content-between mb-3 align-items-center flex-wrap gap-2">
+    <h2>Taken</h2>
+    <a class="btn btn-primary" asp-controller="Tasks" asp-action="Create">+ Nieuw taak</a>
+</div>
+
+<form method="get" asp-controller="Tasks" asp-action="Index" id="taskFilterForm" class="row g-2 mb-3 align-items-end">
+    <div class="col-md-3">
+        <label class="form-label" for="filterStatus">Filter status</label>
+        <select id="filterStatus" class="form-select" name="status">
+            @if (!curStatus.HasValue)
+            { <option value="" selected>Alle</option> }
+            else
+            { <option value="">Alle</option> }
+            @foreach (var st in Enum.GetValues<Taskflow.Models.TaskStatus>())
+            {
+                if (curStatus == st)
+                { <option value="@st" selected>@st</option> }
+                else
+                { <option value="@st">@st</option> }
+            }
+        </select>
+    </div>
+    <div class="col-md-3">
+        <label class="form-label" for="filterSort">Sorteren</label>
+        <select id="filterSort" class="form-select" name="sort">
+            @foreach (var opt in new[] { ("due", "Vervaldatum"), ("title", "Titel"), ("status", "Status") })
+            {
+                if (sort == opt.Item1)
+                { <option value="@opt.Item1" selected>@opt.Item2</option> }
+                else
+                { <option value="@opt.Item1">@opt.Item2</option> }
+            }
+        </select>
+    </div>
+    <div class="col-md-2">
+        <button type="submit" class="btn btn-secondary w-100">Toepassen</button>
+    </div>
+    <div class="col-md-3">
+        <button type="button" id="btnRefreshTasks" class="btn btn-outline-primary w-100">Ververs (Ajax)</button>
+    </div>
+</form>
+
+<div id="taskTableContainer">
+    @await Html.PartialAsync("_TaskTable", Model)
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById('btnRefreshTasks').addEventListener('click', async function () {
+            const status = document.getElementById('filterStatus').value;
+            const sort = document.getElementById('filterSort').value;
+            let url = '@Url.Action("TablePartial", "Tasks")?sort=' + encodeURIComponent(sort);
+            if (status) url += '&status=' + encodeURIComponent(status);
+            const res = await fetch(url, { headers: { 'X-Requested-With': 'XMLHttpRequest' } });
+            if (!res.ok) { alert('Laden mislukt'); return; }
+            document.getElementById('taskTableContainer').innerHTML = await res.text();
+        });
+    </script>
+}

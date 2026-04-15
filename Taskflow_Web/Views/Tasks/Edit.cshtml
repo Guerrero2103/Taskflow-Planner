@@ -1,0 +1,80 @@
+@using Taskflow.Models
+@model TaskItem
+@{
+    ViewData["Title"] = "Bewerk taak";
+}
+
+<h2>Bewerk taak</h2>
+
+<div asp-validation-summary="All" class="alert alert-danger" role="alert"></div>
+
+<form asp-controller="Tasks" asp-action="Edit" asp-route-id="@Model.Id" method="post">
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+    <div class="mb-3">
+        <label for="Title" class="form-label">Titel</label>
+        <input type="text" class="form-control" id="Title" name="Title" value="@Model.Title" required />
+    </div>
+
+    <div class="mb-3">
+        <label for="Description" class="form-label">Beschrijving</label>
+        <textarea class="form-control" id="Description" name="Description" rows="3">@Model.Description</textarea>
+    </div>
+
+    <div class="mb-3">
+        <label for="Status" class="form-label">Status</label>
+        <select class="form-control" id="Status" name="Status">
+            <option value="Todo" selected="@(Model.Status == Taskflow.Models.TaskStatus.Todo)">To Do</option>
+            <option value="Doing" selected="@(Model.Status == Taskflow.Models.TaskStatus.Doing)">Doing</option>
+            <option value="Done" selected="@(Model.Status == Taskflow.Models.TaskStatus.Done)">Done</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label for="CategoryId" class="form-label">Categorie</label>
+        <select class="form-control" id="CategoryId" name="CategoryId">
+            <option value="">-- Kies categorie --</option>
+            @foreach (var cat in ViewBag.Categories)
+            {
+                <option value="@cat.Id" selected="@(Model.CategoryId == cat.Id)">@cat.Name</option>
+            }
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label for="PriorityId" class="form-label">Prioriteit</label>
+        <select class="form-control" id="PriorityId" name="PriorityId">
+            <option value="">-- Kies prioriteit --</option>
+            @foreach (var prio in ViewBag.Priorities)
+            {
+                <option value="@prio.Id" selected="@(Model.PriorityId == prio.Id)">@prio.Name</option>
+            }
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label for="DueDate" class="form-label">Vervaldatum</label>
+        <input type="date" class="form-control" id="DueDate" name="DueDate" value="@Model.DueDate?.ToString("yyyy-MM-dd")" />
+    </div>
+
+    <div class="mb-3">
+        <label for="AssigneeId" class="form-label">Toegewezen aan</label>
+        <select class="form-control" id="AssigneeId" name="AssigneeId">
+            <option value="">-- Niemand --</option>
+            @foreach (var u in ViewBag.Users)
+            {
+                if (Model.AssigneeId == u.Id)
+                {
+                    <option value="@u.Id" selected>@u.DisplayName</option>
+                }
+                else
+                {
+                    <option value="@u.Id">@u.DisplayName</option>
+                }
+            }
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-success">Opslaan</button>
+    <a class="btn btn-secondary" asp-controller="Tasks" asp-action="Index">Annuleer</a>
+</form>

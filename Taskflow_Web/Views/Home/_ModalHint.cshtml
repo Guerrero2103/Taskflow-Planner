@@ -1,0 +1,14 @@
+@{
+    var open = (int)(ViewBag.OpenCount ?? 0);
+}
+<div class="modal-header">
+    <h5 class="modal-title">TaskFlow — tip</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+    <p>Je hebt momenteel <strong>@open</strong> openstaande ta(a)k(en) (Todo of Doing).</p>
+
+</div>
+<div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Sluiten</button>
+</div>

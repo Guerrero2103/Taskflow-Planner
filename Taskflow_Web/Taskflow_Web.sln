@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Taskflow_Web", "Taskflow_Web.csproj", "{9EFD6DEC-169A-46A8-A118-E8156EFFBBF9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Taskflow_Models", "..\Taskflow_Models\Taskflow_Models.csproj", "{4332B331-A4EA-B233-D2C1-8E0CD03B17A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9EFD6DEC-169A-46A8-A118-E8156EFFBBF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EFD6DEC-169A-46A8-A118-E8156EFFBBF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EFD6DEC-169A-46A8-A118-E8156EFFBBF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EFD6DEC-169A-46A8-A118-E8156EFFBBF9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4332B331-A4EA-B233-D2C1-8E0CD03B17A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4332B331-A4EA-B233-D2C1-8E0CD03B17A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4332B331-A4EA-B233-D2C1-8E0CD03B17A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4332B331-A4EA-B233-D2C1-8E0CD03B17A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1737352A-36BF-4AC6-A36C-A7E52C1EADB5}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>TaskFlow</value></data>
+  <data name="Nav_Home" xml:space="preserve"><value>Accueil</value></data>
+  <data name="Nav_Tasks" xml:space="preserve"><value>Tâches</value></data>
+  <data name="Nav_Categories" xml:space="preserve"><value>Catégories</value></data>
+  <data name="Nav_Priorities" xml:space="preserve"><value>Priorités</value></data>
+  <data name="Nav_Login" xml:space="preserve"><value>Connexion</value></data>
+  <data name="Nav_Register" xml:space="preserve"><value>S'inscrire</value></data>
+  <data name="Nav_Logout" xml:space="preserve"><value>Déconnexion</value></data>
+  <data name="Nav_Admin" xml:space="preserve"><value>Administration</value></data>
+  <data name="Nav_Profiles" xml:space="preserve"><value>Profils</value></data>
+  <data name="Nav_Planner" xml:space="preserve"><value>Vue journalière</value></data>
+</root>

@@ -1,0 +1,25 @@
+@model List<Category>
+@{
+    ViewData["Title"] = "Categorieën";
+}
+
+<div class="d-flex justify-content-between mb-3">
+    <h2>Categorieën</h2>
+    <a class="btn btn-primary" asp-action="Create">Nieuw</a>
+</div>
+<table class="table table-striped">
+    <thead><tr><th>Naam</th><th>Beschrijving</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.Name</td>
+                <td>@c.Description</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-secondary" asp-action="Edit" asp-route-id="@c.Id">Bewerk</a>
+                    <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@c.Id">Verwijder</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

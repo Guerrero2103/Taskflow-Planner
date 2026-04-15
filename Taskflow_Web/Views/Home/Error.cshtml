@@ -1,0 +1,12 @@
+@model Taskflow_Web.Models.ErrorViewModel
+@{
+    ViewData["Title"] = "Fout";
+}
+
+<h1 class="text-danger">Er is iets misgegaan.</h1>
+<p>Probeer het later opnieuw of neem contact op met de beheerder.</p>
+
+@if (Model.ShowRequestId)
+{
+    <p><strong>Request ID:</strong> <code>@Model.RequestId</code></p>
+}

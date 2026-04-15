@@ -1,0 +1,23 @@
+@using Taskflow.Models
+@model TaskItem
+@{
+    ViewData["Title"] = "Verwijder taak";
+}
+
+<h2>Verwijder taak</h2>
+
+<p class="alert alert-warning">Weet je zeker dat je deze taak wilt verwijderen?</p>
+
+<dl>
+    <dt>Titel</dt>
+    <dd>@Model.Title</dd>
+    <dt>Categorie</dt>
+    <dd>@Model.Category?.Name</dd>
+    <dt>Status</dt>
+    <dd>@Model.Status</dd>
+</dl>
+
+<form asp-controller="Tasks" asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <button type="submit" class="btn btn-danger">Verwijder</button>
+    <a class="btn btn-secondary" asp-controller="Tasks" asp-action="Index">Annuleer</a>
+</form>

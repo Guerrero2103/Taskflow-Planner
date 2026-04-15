@@ -1,0 +1,39 @@
+@model List<TaskItem>
+@{
+    ViewData["Title"] = "Dagoverzicht";
+    var day = (DateTime)ViewBag.Day;
+}
+
+<h2>Dagoverzicht — @day.ToString("yyyy-MM-dd")</h2>
+<form method="get" class="row g-2 mb-3">
+    <div class="col-auto">
+        <input type="date" name="date" class="form-control" value="@day.ToString("yyyy-MM-dd")" />
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-primary">Tonen</button>
+    </div>
+</form>
+
+@if (Model?.Any() == true)
+{
+    <table class="table table-striped">
+        <thead>
+            <tr><th>Titel</th><th>Status</th><th>Categorie</th><th>Prioriteit</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var t in Model)
+            {
+                <tr>
+                    <td>@t.Title</td>
+                    <td>@t.Status</td>
+                    <td>@t.Category?.Name</td>
+                    <td>@t.Priority?.Name</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>Geen taken met vervaldatum op deze dag.</p>
+}

@@ -1,0 +1,22 @@
+@model List<Priority>
+@{ ViewData["Title"] = "Prioriteiten"; }
+<div class="d-flex justify-content-between mb-3">
+    <h2>Prioriteiten</h2>
+    <a class="btn btn-primary" asp-action="Create">Nieuw</a>
+</div>
+<table class="table table-striped">
+    <thead><tr><th>Niveau</th><th>Naam</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Level</td>
+                <td>@p.Name</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-secondary" asp-action="Edit" asp-route-id="@p.Id">Bewerk</a>
+                    <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@p.Id">Verwijder</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

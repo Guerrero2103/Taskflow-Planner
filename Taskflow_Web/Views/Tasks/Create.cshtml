@@ -1,0 +1,62 @@
+@using Taskflow.Models
+@model TaskItem
+@{
+    ViewData["Title"] = "Nieuw taak";
+}
+
+<h2>Nieuw taak</h2>
+
+<div asp-validation-summary="All" class="alert alert-danger" role="alert"></div>
+
+<form asp-controller="Tasks" asp-action="Create" method="post">
+    <div class="mb-3">
+        <label for="Title" class="form-label">Titel</label>
+        <input type="text" class="form-control" id="Title" name="Title" required />
+    </div>
+
+    <div class="mb-3">
+        <label for="Description" class="form-label">Beschrijving</label>
+        <textarea class="form-control" id="Description" name="Description" rows="3"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label for="CategoryId" class="form-label">Categorie</label>
+        <select class="form-control" id="CategoryId" name="CategoryId">
+            <option value="">-- Kies categorie --</option>
+            @foreach (var cat in ViewBag.Categories)
+            {
+                <option value="@cat.Id">@cat.Name</option>
+            }
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label for="PriorityId" class="form-label">Prioriteit</label>
+        <select class="form-control" id="PriorityId" name="PriorityId">
+            <option value="">-- Kies prioriteit --</option>
+            @foreach (var prio in ViewBag.Priorities)
+            {
+                <option value="@prio.Id">@prio.Name</option>
+            }
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label for="DueDate" class="form-label">Vervaldatum</label>
+        <input type="date" class="form-control" id="DueDate" name="DueDate" />
+    </div>
+
+    <div class="mb-3">
+        <label for="AssigneeId" class="form-label">Toegewezen aan</label>
+        <select class="form-control" id="AssigneeId" name="AssigneeId">
+            <option value="">-- Niemand --</option>
+            @foreach (var u in ViewBag.Users)
+            {
+                <option value="@u.Id">@u.DisplayName</option>
+            }
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-success">Opslaan</button>
+    <a class="btn btn-secondary" asp-controller="Tasks" asp-action="Index">Annuleer</a>
+</form>

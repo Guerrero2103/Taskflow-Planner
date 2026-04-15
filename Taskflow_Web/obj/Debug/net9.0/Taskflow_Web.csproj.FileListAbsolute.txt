@@ -1,0 +1,298 @@
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Views\web.config
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\appsettings.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.staticwebassets.runtime.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.staticwebassets.endpoints.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.exe
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.deps.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.runtimeconfig.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.pdb
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\en\Taskflow_Web.resources.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\fr\Taskflow_Web.resources.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\nl\Taskflow_Web.resources.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Models.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Models.pdb
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.csproj.AssemblyReference.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.Resources.SharedResource.resources
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.Resources.SharedResource.en.resources
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.Resources.SharedResource.fr.resources
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.Resources.SharedResource.nl.resources
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.csproj.GenerateResource.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.AssemblyInfoInputs.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.AssemblyInfo.cs
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.csproj.CoreCompileInputs.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.RazorAssemblyInfo.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.RazorAssemblyInfo.cs
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\en\Taskflow_Web.resources.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\fr\Taskflow_Web.resources.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\nl\Taskflow_Web.resources.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\scopedcss\bundle\Taskflow_Web.styles.css
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\1c655b4y9j-b9sayid5wm.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\iboigskf31-61n19gt1b8.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\2dg9l5f7gm-xtxxf3hu2r.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\9xar45yjg4-bqjiyaj88i.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\zoi1tjjisy-c2jlpeoesf.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\il4s6f2fw4-erw9l3u2r3.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\b086q0s2qs-aexeepp0ev.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\5rd6nq55mq-d7shbmvgxk.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\6wutcwr0pr-ausgxo2sd3.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\bm0rt4s8pr-k8d9w2qqmf.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\uzzdq3f3iv-cosvhxvwiu.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\lf8rsw22u7-ub07r2b239.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\igeiutj35o-fvhpjtyr6v.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\wxnbt5xxv5-b7pk76d08c.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\q4o6m0lthz-fsbi9cje9m.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\8metvcxs7l-rzd6atqjts.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\054cklz339-ee0r1s7dh0.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\6gqoge91vy-dxx9fxp4il.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\5i8sim2sze-jd9uben2k1.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\v5fsedkrp1-khv3u5hwcm.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ly4si5logn-r4e9w2rdcm.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\1aedlvvf0e-lcd1t2u6c8.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\kicq1tiesc-c2oey78nd0.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\hbkihqpcm5-tdbxkamptv.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\6fd759y2qo-j5mq2jizvt.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\z5df390i6z-06098lyss8.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\eyz7rnw5w5-nvvlpmu67g.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\4nmh8aqpqq-s35ty4nyc5.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\m3jvlxln4s-pj5nd1wqec.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\pcc2sscs3q-46ein0sx1k.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\tj0kcnh4oo-v0zj4ognzu.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\coyxxuqgw9-37tfw0ft22.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\vumw2tt477-hrwsygsryq.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\c9pz06vdit-pk9g2wxc8p.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\0tm2y4n8rh-ft3s53vfgj.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\hfe53nful1-6cfz1n2cew.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\bgwnzkbzfy-6pdc2jztkx.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ad6wpsv7a8-493y06b0oq.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\7kj8rcyn1e-iovd86k7lj.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\bhruhoq8w1-vr1egmr9el.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\uy01llh0uu-kbrnm935zg.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\gcv11swode-jj8uyg4cgr.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ecx4tzn7xu-y7v9cxd14o.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\acqi64j133-notf2xhcfb.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\t1vp8d0qmx-h1s4sie4z3.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\6acxm5xkfg-63fj8s7r0e.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\wnfyulv2lx-0j3bgjxly4.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\759p6fs0rc-47otxtyo56.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\b9rwmpyxjg-4v8eqarkd7.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\m2szad0p0l-356vix0kms.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\uhvrowpxlq-83jwlth58m.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\3fiqw1z09y-mrlpezrjn3.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ynjyoy7eey-lzl9nlhx6b.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\1uw908k1mx-ag7o75518u.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\vk2xyrjcao-x0q3zqp4vz.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\3uzbnh1sg0-0i3buxo5is.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\a57uhpf6ib-o1o13a6vjx.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ktim2c6l2r-ttgo8qnofa.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\f25almeyvx-2z0ns9nrw6.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\l0rwrx4u6m-muycvpuwrr.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\64w00mfxag-87fc7y1x7t.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\is4bi1uwaw-mlv21k5csn.gz
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow.9D849D1F.Up2Date
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\refint\Taskflow_Web.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.pdb
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.genruntimeconfig.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\ref\Taskflow_Web.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Views\web.config
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\appsettings.Development.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\appsettings.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.staticwebassets.endpoints.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.staticwebassets.runtime.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.exe
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.deps.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.runtimeconfig.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Web.pdb
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\en\Taskflow_Web.resources.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\fr\Taskflow_Web.resources.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\nl\Taskflow_Web.resources.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Azure.Core.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Azure.Identity.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.ClientModel.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Drawing.Common.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Memory.Data.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Runtime.Caching.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Security.Permissions.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\System.Windows.Extensions.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Models.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\bin\Debug\net9.0\Taskflow_Models.pdb
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.csproj.AssemblyReference.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.Resources.SharedResource.resources
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.Resources.SharedResource.en.resources
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.Resources.SharedResource.fr.resources
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.Resources.SharedResource.nl.resources
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.csproj.GenerateResource.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.GeneratedMSBuildEditorConfig.editorconfig
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.AssemblyInfoInputs.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.AssemblyInfo.cs
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.csproj.CoreCompileInputs.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.MvcApplicationPartsAssemblyInfo.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.RazorAssemblyInfo.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.RazorAssemblyInfo.cs
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\en\Taskflow_Web.resources.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\fr\Taskflow_Web.resources.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\nl\Taskflow_Web.resources.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\scopedcss\bundle\Taskflow_Web.styles.css
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\1c655b4y9j-b9sayid5wm.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\iboigskf31-61n19gt1b8.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\2dg9l5f7gm-xtxxf3hu2r.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\9xar45yjg4-bqjiyaj88i.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\zoi1tjjisy-c2jlpeoesf.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\il4s6f2fw4-erw9l3u2r3.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\b086q0s2qs-aexeepp0ev.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\5rd6nq55mq-d7shbmvgxk.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\6wutcwr0pr-ausgxo2sd3.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\bm0rt4s8pr-k8d9w2qqmf.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\uzzdq3f3iv-cosvhxvwiu.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\lf8rsw22u7-ub07r2b239.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\igeiutj35o-fvhpjtyr6v.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\wxnbt5xxv5-b7pk76d08c.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\q4o6m0lthz-fsbi9cje9m.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\8metvcxs7l-rzd6atqjts.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\054cklz339-ee0r1s7dh0.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\6gqoge91vy-dxx9fxp4il.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\5i8sim2sze-jd9uben2k1.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\v5fsedkrp1-khv3u5hwcm.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ly4si5logn-r4e9w2rdcm.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\1aedlvvf0e-lcd1t2u6c8.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\kicq1tiesc-c2oey78nd0.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\hbkihqpcm5-tdbxkamptv.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\6fd759y2qo-j5mq2jizvt.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\z5df390i6z-06098lyss8.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\eyz7rnw5w5-nvvlpmu67g.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\4nmh8aqpqq-s35ty4nyc5.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\m3jvlxln4s-pj5nd1wqec.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\pcc2sscs3q-46ein0sx1k.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\tj0kcnh4oo-v0zj4ognzu.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\coyxxuqgw9-37tfw0ft22.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\vumw2tt477-hrwsygsryq.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\c9pz06vdit-pk9g2wxc8p.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\0tm2y4n8rh-ft3s53vfgj.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\hfe53nful1-6cfz1n2cew.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\bgwnzkbzfy-6pdc2jztkx.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ad6wpsv7a8-493y06b0oq.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\7kj8rcyn1e-iovd86k7lj.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\bhruhoq8w1-vr1egmr9el.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\uy01llh0uu-kbrnm935zg.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\gcv11swode-jj8uyg4cgr.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ecx4tzn7xu-y7v9cxd14o.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\acqi64j133-notf2xhcfb.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\t1vp8d0qmx-h1s4sie4z3.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\6acxm5xkfg-63fj8s7r0e.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\wnfyulv2lx-0j3bgjxly4.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\759p6fs0rc-47otxtyo56.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\b9rwmpyxjg-4v8eqarkd7.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\m2szad0p0l-356vix0kms.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\uhvrowpxlq-83jwlth58m.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\3fiqw1z09y-mrlpezrjn3.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ynjyoy7eey-lzl9nlhx6b.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\1uw908k1mx-ag7o75518u.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\vk2xyrjcao-x0q3zqp4vz.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\3uzbnh1sg0-0i3buxo5is.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\a57uhpf6ib-o1o13a6vjx.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\ktim2c6l2r-ttgo8qnofa.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\f25almeyvx-2z0ns9nrw6.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\l0rwrx4u6m-muycvpuwrr.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\64w00mfxag-87fc7y1x7t.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\compressed\is4bi1uwaw-mlv21k5csn.gz
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.build.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.development.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow.9D849D1F.Up2Date
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\refint\Taskflow_Web.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.pdb
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\Taskflow_Web.genruntimeconfig.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Web\obj\Debug\net9.0\ref\Taskflow_Web.dll

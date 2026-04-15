@@ -1,0 +1,79 @@
+@model List<AdminUserRow>
+@using Taskflow.Models
+@{
+    ViewData["Title"] = "Gebruikersbeheer";
+}
+
+<h2>Gebruikersbeheer</h2>
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>E-mail</th>
+            <th>Naam</th>
+            <th>Rollen</th>
+            <th>Blokkade</th>
+            <th>Acties</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@u.Email</td>
+                <td>@u.DisplayName</td>
+                <td>@u.Roles</td>
+                <td>
+                    @if (u.LockoutEnabled && u.LockoutEnd > DateTimeOffset.UtcNow)
+                    {
+                        <span class="text-danger">Geblokkeerd tot @u.LockoutEnd?.LocalDateTime</span>
+                    }
+                    else
+                    {
+                        <span class="text-success">Actief</span>
+                    }
+                </td>
+                <td>
+                    <form asp-action="BlockUser" method="post" class="d-inline">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="userId" value="@u.Id" />
+                        <button type="submit" class="btn btn-sm btn-warning">Blokkeer</button>
+                    </form>
+                    <form asp-action="UnblockUser" method="post" class="d-inline">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="userId" value="@u.Id" />
+                        <button type="submit" class="btn btn-sm btn-success">Deblokkeer</button>
+                    </form>
+                    <form asp-action="SetRole" method="post" class="d-inline">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="userId" value="@u.Id" />
+                        <select name="roleName" class="form-select form-select-sm d-inline w-auto">
+                            <option value="@TaskflowRoles.Administrator">@TaskflowRoles.Administrator</option>
+                            <option value="@TaskflowRoles.Medewerker">@TaskflowRoles.Medewerker</option>
+                            <option value="@TaskflowRoles.Geregistreerd">@TaskflowRoles.Geregistreerd</option>
+                        </select>
+                        <button type="submit" class="btn btn-sm btn-primary">Rol +</button>
+                    </form>
+                    <form asp-action="RemoveRole" method="post" class="d-inline">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="userId" value="@u.Id" />
+                        <select name="roleName" class="form-select form-select-sm d-inline w-auto">
+                            <option value="@TaskflowRoles.Administrator">@TaskflowRoles.Administrator</option>
+                            <option value="@TaskflowRoles.Medewerker">@TaskflowRoles.Medewerker</option>
+                            <option value="@TaskflowRoles.Geregistreerd">@TaskflowRoles.Geregistreerd</option>
+                        </select>
+                        <button type="submit" class="btn btn-sm btn-outline-danger">Rol −</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

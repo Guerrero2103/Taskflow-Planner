@@ -1,0 +1,24 @@
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\bin\Debug\net9.0\Taskflow_Models.deps.json
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\bin\Debug\net9.0\Taskflow_Models.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\bin\Debug\net9.0\Taskflow_Models.pdb
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.csproj.AssemblyReference.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.AssemblyInfoInputs.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.AssemblyInfo.cs
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.csproj.CoreCompileInputs.cache
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\refint\Taskflow_Models.dll
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.pdb
+C:\Users\abdul\Desktop\Test Projects\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\ref\Taskflow_Models.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\bin\Debug\net9.0\Taskflow_Models.deps.json
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\bin\Debug\net9.0\Taskflow_Models.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\bin\Debug\net9.0\Taskflow_Models.pdb
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.csproj.AssemblyReference.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.GeneratedMSBuildEditorConfig.editorconfig
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.AssemblyInfoInputs.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.AssemblyInfo.cs
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.csproj.CoreCompileInputs.cache
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\refint\Taskflow_Models.dll
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\Taskflow_Models.pdb
+E:\EHB 2025 2026\Internship PRG2\Taskflow Planner\Taskflow_Models\obj\Debug\net9.0\ref\Taskflow_Models.dll

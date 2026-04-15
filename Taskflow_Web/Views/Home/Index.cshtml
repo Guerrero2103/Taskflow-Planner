@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center py-4">
+    <h1 class="display-6">Welkom bij TaskFlow</h1>
+    <p class="lead text-muted">Beheer je taken, categorieën en prioriteiten.</p>
+
+    <div class="d-flex flex-wrap gap-2 justify-content-center mt-4">
+        <a class="btn btn-primary btn-lg" asp-controller="Tasks" asp-action="Index">Naar taken</a>
+        <a class="btn btn-outline-primary btn-lg" asp-controller="Tasks" asp-action="Create">Nieuw taak</a>
+        <button type="button" class="btn btn-outline-secondary btn-lg" id="btnShowModal" data-bs-toggle="modal" data-bs-target="#hintModal">Info (modal)</button>
+    </div>
+</div>
+
+<div class="modal fade" id="hintModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content" id="hintModalContent">
+            <div class="p-4 text-center text-muted">Laden…</div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById('hintModal').addEventListener('show.bs.modal', async function () {
+            const box = document.getElementById('hintModalContent');
+            box.innerHTML = '<div class="p-4 text-center text-muted">Laden…</div>';
+            try {
+                const r = await fetch('@Url.Action("ModalHint", "Home")');
+                box.innerHTML = await r.text();
+            } catch {
+                box.innerHTML = '<div class="alert alert-danger m-3">Laden mislukt.</div>';
+            }
+        });
+    </script>
+}

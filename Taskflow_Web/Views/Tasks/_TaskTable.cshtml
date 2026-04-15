@@ -1,0 +1,40 @@
+@model List<TaskItem>
+@if (Model?.Any() == true)
+{
+    <table class="table table-striped" id="taskTable">
+        <thead>
+            <tr>
+                <th>Titel</th>
+                <th>Beschrijving</th>
+                <th>Categorie</th>
+                <th>Prioriteit</th>
+                <th>Status</th>
+                <th>Vervaldatum</th>
+                <th>Assignee</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Title</td>
+                    <td>@item.Description</td>
+                    <td>@item.Category?.Name</td>
+                    <td>@item.Priority?.Name</td>
+                    <td>@item.Status</td>
+                    <td>@item.DueDate?.ToString("yyyy-MM-dd")</td>
+                    <td>@item.Assignee?.DisplayName</td>
+                    <td>
+                        <a class="btn btn-sm btn-outline-secondary" asp-controller="Tasks" asp-action="Edit" asp-route-id="@item.Id">Edit</a>
+                        <a class="btn btn-sm btn-outline-danger" asp-controller="Tasks" asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p class="text-muted">Geen taken gevonden.</p>
+}
